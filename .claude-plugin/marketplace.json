@@ -189,6 +189,22 @@
         "research",
         "planning"
       ]
+    },
+    {
+      "name": "tribute-film",
+      "source": {
+        "source": "github",
+        "repo": "Lorch19/tribute-film"
+      },
+      "description": "Make a tribute film for someone you love: a guided interview, their photos and music, a plan you can change, a fast draft, and the finished video. Any event: birthday, wedding, retirement, memorial.",
+      "category": "productivity",
+      "keywords": [
+        "video",
+        "film",
+        "tribute",
+        "photos",
+        "music"
+      ]
     }
   ]
 }
